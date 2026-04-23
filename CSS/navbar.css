@@ -1,0 +1,43 @@
+* {
+    margin: 0;
+    box-sizing: border-box;
+}
+
+nav {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    padding: 20px;
+    background-color: #01050c;
+}
+.nav_img{
+    width: 125px;
+    height: 125px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.menu .menulist{
+    list-style: none;
+    display: flex;
+    gap: 24px;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.menu a{
+    color: #fff;
+    text-decoration: none;
+    font-family: "Hanalei Fill", system-ui;
+    font-weight: 400;
+    padding: 6px 8px;
+    font-size: 15px;
+    font-style: normal;
+}
+
+.menu a.active{
+    border-bottom: 2px solid #fff;
+}

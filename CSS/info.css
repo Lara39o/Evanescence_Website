@@ -1,0 +1,46 @@
+/* 1. Define the font family */
+@font-face {
+  font-family: 'Evanescent';
+  src: local(Costum font);
+  font-weight: normal;
+  font-style: normal;
+}
+
+/* 2. Apply it to your elements */
+.band-logo {
+  font-family: 'Evanescent', serif; /* Use serif as a fallback */
+  font-size: 48px;
+  /* text-transform: lowercase; Most Evanescence logos use lowercase styles */
+}
+
+body {
+    background-color: #002028;
+}
+
+.info {
+    display: flex;
+    flex-direction: column;
+    align-items: left;
+    margin-top: 20px;
+    margin-bottom: 30px;
+}
+
+.banner {
+    margin-left: 20px;
+    margin-right: 20px;
+    border-radius: 5px;
+}
+
+.info h1 {
+    font-family: 'Evanescent', serif;
+    color: #e3fbfb;
+    margin: 30px 5px 10px 20px;
+    font-size: 40px;
+    font-optical-sizing: auto;
+}
+
+.info p {
+    color: aliceblue;
+    margin: 10px 20px 10px 20px;
+    font-optical-sizing: auto;
+}
