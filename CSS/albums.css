@@ -100,6 +100,23 @@
     border: 2px solid #e3fbfb;
 }
 
+#group_05 {
+    padding: 25px;
+    height: 100%;
+    background-color: rgba(22, 126, 119, 0.8);
+    color: #e3fbfb;
+    border-radius: 20px;
+    border: 2px solid #e3fbfb;
+}
+
+#group_06 {
+    padding: 25px;
+    height: 100%;
+    background-color: rgba(13, 57, 80, 0.8);
+    color: #e3fbfb;
+    border-radius: 20px;
+    border: 2px solid #e3fbfb;
+}
 
 @media only screen and (max-width:800px) {
     .covers {
